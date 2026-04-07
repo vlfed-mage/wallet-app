@@ -1,1 +1,1 @@
-# Test Task: Senior Front-End Developer
+# Test Task: Wallet app
